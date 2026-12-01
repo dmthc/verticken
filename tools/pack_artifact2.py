@@ -24,6 +24,10 @@ os.makedirs(OUT + "/rows", exist_ok=True)
 os.makedirs(OUT + "/words", exist_ok=True)
 
 
+# Verlagswörter ohne Suchwert (Verlag steht im Index, damit z. B. "Alpmann Schmidt" vom Buchrücken hilft)
+PUB_STOP = set("verlag verlags verlagsgesellschaft verlagsges gmbh mbh juristische lehrgange lehrgaenge auflage buchverlag druck edition".split())
+
+
 def b36(n):
     d, s = "0123456789abcdefghijklmnopqrstuvwxyz", ""
     while True:
@@ -54,7 +58,7 @@ for f in os.listdir(SRC + "/isbn"):
     for line in open(SRC + "/isbn/" + f, encoding="utf-8"):
         p = line.rstrip("\n").split("\t")
         if p[0].startswith("9783"):
-            recs[int(p[0])] = [p[1], p[2].split(",")[0] if len(p) > 2 else "", p[3] if len(p) > 3 else ""]
+            recs[int(p[0])] = [p[1], p[2].split(",")[0] if len(p) > 2 else "", p[3] if len(p) > 3 else "", p[4] if len(p) > 4 else ""]
             n_ol += 1
 for line in open(DNB, encoding="utf-8"):
     p = line.rstrip("\n").split("\t")
@@ -66,9 +70,9 @@ for line in open(DNB, encoding="utf-8"):
     n_dnb += 1
     if old:
         n_both += 1
-        recs[k] = [p[1], p[2] or old[1], p[3] or old[2]]
+        recs[k] = [p[1], p[2] or old[1], p[3] or old[2], (p[4] if len(p) > 4 else "") or old[3]]
     else:
-        recs[k] = [p[1], p[2], p[3]]
+        recs[k] = [p[1], p[2], p[3], p[4] if len(p) > 4 else ""]
 n_online = 0
 if os.path.exists(DNB + ".online"):
     for line in open(DNB + ".online"):
@@ -85,14 +89,14 @@ for c in range(0, len(keys), chunk):
     firsts.append(str(part[0]))
     prev, deltas, ys, aus, tis = BASE, [], [], [], []
     for j, isbn in enumerate(part):
-        t, a, y = recs[isbn]
+        t, a, y, pub = recs[isbn]
         deltas.append(b36(isbn - prev))
         ys.append(y)
         aus.append(cl(a, AUTHOR))
         tis.append(cl(t, TITLE))
         prev = isbn
         row = c + j
-        for w in set(tokens(t)) | set(tokens(a)[:4]):
+        for w in set(tokens(t)) | set(tokens(a)[:4]) | set([x for x in tokens(pub) if x not in PUB_STOP][:2]):
             index.setdefault(w, []).append(row)
     # spaltenweise: 1 Zeile ISBN-Abstände, dann je n Zeilen Jahr, Autor, Titel (komprimiert besser)
     lines = [",".join(deltas)] + ys + aus + tis
