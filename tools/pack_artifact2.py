@@ -4,7 +4,7 @@
 Aufruf: python3 tools/pack_artifact2.py OL_DATA_ORDNER DNB_TSV AUSGABE_ORDNER
 
 Quellen: Open Library (data/isbn/*.tsv aus build_db.py) und Deutsche Nationalbibliothek (build_dnb.py).
-Nur ISBNs 978-3… Bei doppelten ISBNs gewinnt der DNB-Titel.
+Alle ISBNs 978/979 (ohne 979-0). Bei doppelten ISBNs gewinnt der DNB-Titel.
 Jede Datei ist zlib-komprimiert und Base64-kodiert (reiner Text, im Browser per DecompressionStream lesbar).
     rows/NNN.txt  – Bücher nach ISBN sortiert, spaltenweise: Zeile 1 ISBN-Abstände (base36, Komma),
                     dann n Zeilen Jahr, n Zeilen Autor, n Zeilen Titel
@@ -18,7 +18,8 @@ from build_db import tokens  # gleiche Wortzerlegung wie in der App
 
 CTRL = re.compile(r"[\x00-\x1f\x7f�​-‏  ﻿]")
 SRC, DNB, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
-SHARDS, BASE, MAX_ROW_FILES = 256, 9783000000000, 200
+SHARDS, BASE, MAX_ROW_FILES = 256, 9780000000000, 200
+OK = lambda i: i.startswith(("978", "979")) and not i.startswith("9790")  # 979-0 = Noten (ISMN)
 TITLE, AUTHOR = int(os.environ.get("TITLE_LEN", 40)), int(os.environ.get("AUTHOR_LEN", 25))
 os.makedirs(OUT + "/rows", exist_ok=True)
 os.makedirs(OUT + "/words", exist_ok=True)
@@ -57,12 +58,12 @@ n_ol = n_dnb = n_both = 0
 for f in os.listdir(SRC + "/isbn"):
     for line in open(SRC + "/isbn/" + f, encoding="utf-8"):
         p = line.rstrip("\n").split("\t")
-        if p[0].startswith("9783"):
+        if OK(p[0]):
             recs[int(p[0])] = [p[1], p[2].split(",")[0] if len(p) > 2 else "", p[3] if len(p) > 3 else "", p[4] if len(p) > 4 else ""]
             n_ol += 1
 for line in open(DNB, encoding="utf-8"):
     p = line.rstrip("\n").split("\t")
-    if len(p) < 4 or not p[0].startswith("9783"):
+    if len(p) < 4 or not OK(p[0]):
         continue
     k = int(p[0])
     p[2] = dnb_author(p[2])
@@ -114,7 +115,7 @@ for k in range(SHARDS):
     lines = sorted(shards.get(k, []))
     put(f"{OUT}/words/{k:03d}.txt", "\n".join(lines) + "\n")
 
-meta = {"v": 3, "enc": "zlib-base64", "records": len(keys), "chunk": chunk, "shards": SHARDS, "firsts": firsts,
+meta = {"v": 3, "base": BASE, "enc": "zlib-base64", "records": len(keys), "chunk": chunk, "shards": SHARDS, "firsts": firsts,
         "source": "Open Library und der Deutschen Nationalbibliothek",
         "built": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")}
 json.dump(meta, open(OUT + "/meta.json", "w"))
