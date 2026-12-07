@@ -62,19 +62,33 @@ for f in os.listdir(SRC + "/isbn"):
         if OK(p[0]):
             recs[int(p[0])] = [p[1], p[2].split(",")[0] if len(p) > 2 else "", p[3] if len(p) > 3 else "", p[4] if len(p) > 4 else ""]
             n_ol += 1
+extra, groups = {}, {}
 for line in open(DNB, encoding="utf-8"):
     p = line.rstrip("\n").split("\t")
     if len(p) < 4 or not OK(p[0]):
         continue
     k = int(p[0])
     p[2] = dnb_author(p[2])
-    old = recs.get(k)
     n_dnb += 1
+    g = groups.setdefault(k, {}).setdefault(p[1], [0, "", "", set(), set(), set()])
+    g[0] += 1
+    g[1] = g[1] or p[2]
+    g[2] = g[2] or (p[4] if len(p) > 4 else "")
+    if p[3]: g[3].add(p[3])
+    if len(p) > 5: g[4].update(filter(None, p[5].split(",")))
+    if len(p) > 6 and p[6]: g[5].add(p[6])
+# Je ISBN den häufigsten DNB-Titel nehmen (manche ISBNs wurden für mehrere Bücher vergeben);
+# Reihennummer und Preis nur von diesem Titel, Jahr = frühestes, Anzahl = Auflagen
+for k, gs in groups.items():
+    t, (cnt, a, pub, ys, sn, pr) = max(gs.items(), key=lambda kv: kv[1][0])
+    old = recs.get(k)
     if old:
         n_both += 1
-        recs[k] = [p[1], p[2] or old[1], p[3] or old[2], (p[4] if len(p) > 4 else "") or old[3]]
+        recs[k] = [t, a or old[1], min(ys) if ys else old[2], pub or old[3]]
     else:
-        recs[k] = [p[1], p[2], p[3], p[4] if len(p) > 4 else ""]
+        recs[k] = [t, a, min(ys) if ys else "", pub]
+    extra[k] = [sn, pr, cnt]
+groups = None
 n_online = 0
 if os.path.exists(DNB + ".online"):
     for line in open(DNB + ".online"):
@@ -89,7 +103,7 @@ firsts, index = [], {}
 for c in range(0, len(keys), chunk):
     part = keys[c:c + chunk]
     firsts.append(str(part[0]))
-    prev, deltas, ys, aus, tis, pbs = BASE, [], [], [], [], []
+    prev, deltas, ys, aus, tis, pbs, sns, prs, cns = BASE, [], [], [], [], [], [], [], []
     for j, isbn in enumerate(part):
         t, a, y, pub = recs[isbn]
         deltas.append(b36(isbn - prev))
@@ -97,12 +111,17 @@ for c in range(0, len(keys), chunk):
         aus.append(cl(a, AUTHOR))
         tis.append(cl(t, TITLE))
         pbs.append(cl(re.sub(r"\s*(?:verlag(?:sgesellschaft)?|verl\.|gmbh|mbh|& co\.?|kg|ag)\b\.?", " ", pub, flags=re.I).strip(" ,.;:"), PUBL))
+        ex = extra.get(isbn)
+        sns.append(",".join(sorted(ex[0])[:3]) if ex else "")
+        prs.append(",".join(sorted(ex[1])[:3]) if ex else "")
+        cns.append(str(ex[2]) if ex and ex[2] > 1 else "")
         prev = isbn
         row = c + j
-        for w in set(tokens(t)) | set(tokens(a)[:4]) | set([x for x in tokens(pub) if x not in PUB_STOP][:2]):
+        nums = {"n" + x for x in (ex[0] if ex else ())}  # Reihennummer suchbar als "n7627"
+        for w in set(tokens(t)) | set(tokens(a)[:4]) | set([x for x in tokens(pub) if x not in PUB_STOP][:2]) | nums:
             index.setdefault(w, []).append(row)
     # spaltenweise: 1 Zeile ISBN-Abstände, dann je n Zeilen Jahr, Autor, Titel (komprimiert besser)
-    lines = [",".join(deltas)] + ys + aus + tis + pbs  # Verlag am Ende (ältere Apps lesen nur bis Titel)
+    lines = [",".join(deltas)] + ys + aus + tis + pbs + sns + prs + cns  # Verlag am Ende (ältere Apps lesen nur bis Titel)
     put(f"{OUT}/rows/{c // chunk:03d}.txt", "\n".join(lines) + "\n")
 recs = None
 
@@ -117,7 +136,7 @@ for k in range(SHARDS):
     lines = sorted(shards.get(k, []))
     put(f"{OUT}/words/{k:03d}.txt", "\n".join(lines) + "\n")
 
-meta = {"v": 3, "base": BASE, "pub": True, "enc": "zlib-base64", "records": len(keys), "chunk": chunk, "shards": SHARDS, "firsts": firsts,
+meta = {"v": 3, "base": BASE, "pub": True, "ext": True, "enc": "zlib-base64", "records": len(keys), "chunk": chunk, "shards": SHARDS, "firsts": firsts,
         "source": "Open Library und der Deutschen Nationalbibliothek",
         "built": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")}
 json.dump(meta, open(OUT + "/meta.json", "w"))
