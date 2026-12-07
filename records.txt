@@ -1,0 +1,71 @@
+<https://d-nb.info/200080997> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/ontology/bibo/Collection> .
+<https://d-nb.info/200080997> <http://purl.org/dc/terms/medium> <http://rdaregistry.info/termList/RDACarrierType/1044> .
+<https://d-nb.info/200080997> <http://rdaregistry.info/Elements/u/P60049> <http://rdaregistry.info/termList/RDAContentType/1020> .
+<https://d-nb.info/200080997> <http://rdaregistry.info/Elements/u/P60050> <http://rdaregistry.info/termList/RDAMediaType/1007> .
+<https://d-nb.info/200080997> <http://rdaregistry.info/Elements/u/P60048> <http://rdaregistry.info/termList/RDACarrierType/1049> .
+<https://d-nb.info/200080997> <http://purl.org/dc/elements/1.1/identifier> "(DE-101)200080997"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200080997> <http://purl.org/dc/elements/1.1/identifier> "(OCoLC)713934278"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200080997> <http://purl.org/dc/elements/1.1/title> "Ellery Queen's Kriminal-Magazin"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200080997> <http://schema.org/exampleOfWork> _:node1k0rmm5k0x637179380 .
+<https://d-nb.info/200080997> <http://purl.org/dc/elements/1.1/publisher> "Heyne"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200080997> <http://rdaregistry.info/Elements/u/P60163> "Mu\u0308nchen"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200080997> <http://rdaregistry.info/Elements/u/P60333> "Mu\u0308nchen : Heyne"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200080997> <http://rdaregistry.info/Elements/u/P60539> "18 cm"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200080997> <http://purl.org/dc/terms/isPartOf> _:node1k0rmm5k0x637179381 .
+<https://d-nb.info/200080997> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 1580. 1590"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200080997> <http://www.w3.org/2007/05/powder-s#describedby> <https://d-nb.info/200080997/about> .
+<https://d-nb.info/200080997> <http://www.w3.org/2002/07/owl#sameAs> <http://hub.culturegraph.org/resource/DNB-200080997> .
+<https://d-nb.info/200081004> <http://purl.org/dc/terms/isPartOf> <https://d-nb.info/200080997> .
+
+<https://d-nb.info/200130102> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/ontology/bibo/Collection> .
+<https://d-nb.info/200130102> <http://purl.org/dc/terms/medium> <http://rdaregistry.info/termList/RDACarrierType/1044> .
+<https://d-nb.info/200130102> <http://rdaregistry.info/Elements/u/P60049> <http://rdaregistry.info/termList/RDAContentType/1020> .
+<https://d-nb.info/200130102> <http://rdaregistry.info/Elements/u/P60050> <http://rdaregistry.info/termList/RDAMediaType/1007> .
+<https://d-nb.info/200130102> <http://rdaregistry.info/Elements/u/P60048> <http://rdaregistry.info/termList/RDACarrierType/1049> .
+<https://d-nb.info/200130102> <http://purl.org/dc/elements/1.1/identifier> "(DE-101)200130102"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200130102> <http://purl.org/dc/elements/1.1/identifier> "(OCoLC)643031370"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200130102> <http://rdaregistry.info/Elements/u/P60327> "hrsg. von Herbert W. Franke"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200130102> <http://purl.org/dc/elements/1.1/title> "Science-fiction-story-reader"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200130102> <http://id.loc.gov/vocabulary/relators/edt> <https://d-nb.info/gnd/118702912> .
+<https://d-nb.info/200130102> <http://purl.org/dc/elements/1.1/publisher> "Heyne"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200130102> <http://rdaregistry.info/Elements/u/P60163> "Mu\u0308nchen"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200130102> <http://rdaregistry.info/Elements/u/P60333> "Mu\u0308nchen : Heyne"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200130102> <http://rdaregistry.info/Elements/u/P60539> "18 cm"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200130102> <http://purl.org/dc/terms/isPartOf> _:node1k0rmm5k0x637179680 .
+<https://d-nb.info/200130102> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 3398"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200130102> <http://www.w3.org/2007/05/powder-s#describedby> <https://d-nb.info/200130102/about> .
+<https://d-nb.info/200130102> <http://www.w3.org/2002/07/owl#sameAs> <http://hub.culturegraph.org/resource/DNB-200130102> .
+<https://d-nb.info/200130110> <http://purl.org/dc/terms/isPartOf> <https://d-nb.info/200130102> .
+
+<https://d-nb.info/200419900> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/ontology/bibo/Document> .
+<https://d-nb.info/200419900> <http://purl.org/dc/terms/medium> <http://rdaregistry.info/termList/RDACarrierType/1044> .
+<https://d-nb.info/200419900> <http://rdaregistry.info/Elements/u/P60049> <http://rdaregistry.info/termList/RDAContentType/1020> .
+<https://d-nb.info/200419900> <http://rdaregistry.info/Elements/u/P60049> <http://rdaregistry.info/termList/RDAContentType/1014> .
+<https://d-nb.info/200419900> <http://rdaregistry.info/Elements/u/P60050> <http://rdaregistry.info/termList/RDAMediaType/1007> .
+<https://d-nb.info/200419900> <http://rdaregistry.info/Elements/u/P60048> <http://rdaregistry.info/termList/RDACarrierType/1049> .
+<https://d-nb.info/200419900> <http://purl.org/dc/elements/1.1/identifier> "(DE-101)200419900"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://purl.org/ontology/bibo/isbn13> "9783453550230"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://rdaregistry.info/Elements/u/P60521> "DM 6.80"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://purl.org/ontology/bibo/isbn10> "3453550234"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://rdaregistry.info/Elements/u/P60521> "DM 6.80"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://purl.org/dc/elements/1.1/identifier> "(OCoLC)174890496"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://rdaregistry.info/Elements/u/P60327> "Marcel Brion. [Dt. U\u0308bers. auf d. Grundlage d. u\u0308berarb. engl. Ausg. von Helmuth Eggert. Literaturhinw. u. Zeittaf. wurden erarb. von Hubert Fritz]"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://purl.org/dc/elements/1.1/title> "Die Medici"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://schema.org/exampleOfWork> _:node1k6a0v16bx71504664 .
+<https://d-nb.info/200419900> <http://purl.org/dc/terms/creator> <https://d-nb.info/gnd/11866011X> .
+<https://d-nb.info/200419900> <http://id.loc.gov/vocabulary/relators/aut> <https://d-nb.info/gnd/11866011X> .
+<https://d-nb.info/200419900> <http://purl.org/ontology/bibo/edition> "Genehmigte ungeku\u0308rzte Taschenbuchausg."^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://purl.org/dc/elements/1.1/publisher> "Heyne"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://rdaregistry.info/Elements/u/P60163> "Mu\u0308nchen"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://rdaregistry.info/Elements/u/P60333> "Mu\u0308nchen : Heyne, 1975"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://rdaregistry.info/Elements/u/P60539> "18 cm"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://rdaregistry.info/Elements/u/P60470> "zahlr. Ill. (z.T. farb.)"@de .
+<https://d-nb.info/200419900> <http://purl.org/dc/terms/isPartOf> _:node1k6a0v16bx71504665 .
+<https://d-nb.info/200419900> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Biographien ; 20"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://rdaregistry.info/Elements/u/P60470> "Lizenz d. Verl. Brockhaus, Wiesbaden. - Literaturverz. S. 179 - 188."@de .
+<https://d-nb.info/200419900> <http://www.w3.org/2007/05/powder-s#describedby> <https://d-nb.info/200419900/about> .
+<https://d-nb.info/200419900> <http://purl.org/dc/terms/issued> "1975"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://rdaregistry.info/Elements/u/P60493> "e. Florentiner Familie"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://iflastandards.info/ns/isbd/elements/P1053> "192 S."^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://www.w3.org/2002/07/owl#sameAs> <http://hub.culturegraph.org/resource/DNB-200419900> .
+

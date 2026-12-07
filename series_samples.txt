@@ -1,0 +1,300 @@
+<https://ld.zdb-services.de/resource/22403-0> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/22403-0> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 10"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/22403-0> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 10, Heyne-Report"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/26168-3> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/26168-3> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 19 / Heyne-Sachbuch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/26168-3> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 19, Heyne-Sachbuch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/27407-0> <http://purl.org/dc/terms/isPartOf> "Heyne-Bu\u0308cher : H"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/51329-5> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/51329-5> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 15 / Markt & Technik bei Heyne"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/51329-5> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 15, Markt & Technik bei Heyne"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/155515-7> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / Heyne-Science-Fiction-Magazin"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/161745-X> <http://purl.org/dc/terms/isPartOf> "Heyne-Bildpaperback"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/188543-1> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/188543-1> <http://rdaregistry.info/Elements/u/P60493> "Heyne-Biographien"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/188543-1> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 12"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/188543-1> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 12, Heyne-Biographien"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/258145-0> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/270818-8> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 06 / Das Science-Fiction-Jahr"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/561557-4> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/561557-4> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 29"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/561557-4> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 29, Heyne-Lyrik"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/569113-8> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/569113-8> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 32"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/569113-8> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 32, Heyne-Filmbibliothek"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/597571-2> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/597571-2> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 36"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/597571-2> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 36, Religion und Glaube"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/768633-X> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/768633-X> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 35"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/768633-X> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 35, Cartoon & Satire"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/797959-9> <http://purl.org/dc/terms/isPartOf> "Heyne-Bu\u0308cher : H"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1140941-1> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1140941-1> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 8"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1140941-1> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 8, Heyne-Ratgeber"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1170495-0> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1170495-0> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 9"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1170495-0> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 9, Heyne-Ex-Libris"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1177984-6> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1177984-6> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 16 / Perry Rhodan"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1177984-6> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 16, Perry Rhodan"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1213516-1> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1213516-1> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 6"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1213516-1> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 6, Heyne-Science-fiction & Fantasy"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1245200-2> <http://purl.org/dc/terms/isPartOf> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1245201-4> <http://purl.org/dc/terms/isPartOf> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1245202-6> <http://purl.org/dc/terms/isPartOf> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1245203-8> <http://purl.org/dc/terms/isPartOf> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1245204-X> <http://purl.org/dc/terms/isPartOf> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1245205-1> <http://purl.org/dc/terms/isPartOf> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1245206-3> <http://purl.org/dc/terms/isPartOf> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1245207-5> <http://purl.org/dc/terms/isPartOf> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1245235-X> <http://purl.org/dc/terms/isPartOf> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1245236-1> <http://purl.org/dc/terms/isPartOf> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1245237-3> <http://purl.org/dc/terms/isPartOf> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1245265-8> <http://purl.org/dc/terms/isPartOf> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1261807-X> <http://purl.org/dc/terms/isPartOf> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1261837-8> <http://purl.org/dc/terms/isPartOf> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1310680-6> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1310680-6> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 22 / Heyne Kompaktwissen"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1310680-6> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 22, Heyne Kompaktwissen"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1328723-0> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1328723-0> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 18"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1328723-0> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 18, Heyne-Scene"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1391919-2> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1391919-2> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 16 / Exquisit-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1391919-2> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 16, Exquisit-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/1437052-9> <http://purl.org/dc/terms/isPartOf> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/2031382-2> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/2031382-2> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 62"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/2031382-2> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 62, Diana-Taschenbuch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/2080203-1> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/2080203-1> <http://purl.org/dc/terms/alternative> "Heyne-Bu\u0308cher / 1"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://ld.zdb-services.de/resource/2080203-1> <http://purl.org/dc/elements/1.1/title> "Heyne-Bu\u0308cher / 1, Heyne allgemeine Reihe"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200017470> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 1687"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637179381 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200080997> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 1580. 1590"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637179680 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200130102> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 3398"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200171674> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 2326"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200241427> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 2310"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200252488> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 6891"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71504185 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71504665 <http://purl.org/dc/terms/title> "Heyne-Biographien"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200419900> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Biographien ; 20"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71505500 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200526367> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4458"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200554123> <http://purl.org/dc/terms/bibliographicCitation> "Goldmann ; 4048 : Goldmann-Krimi : Rote Krimi"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637181239 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200647911> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5219"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637182138 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200732633> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5386"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637183917 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200956779> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5076"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637184215 <http://purl.org/dc/terms/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/200980130> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Bu\u0308cher ; Nr. 4423 : Heyne-Lexika"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/20098134X> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 6969"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201061864> <http://purl.org/dc/terms/bibliographicCitation> "Goldmann ; 4349 : Goldmann-Krimi"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637185100 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201083302> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 7032"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637185813 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201126613> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5328"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637185814 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201126621> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5331"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637186082 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201150700> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5332"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637186214 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201162199> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5337"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637186229 <http://purl.org/dc/terms/title> "Heyne-Bu\u0308cher / 06"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201163527> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Bu\u0308cher / 06 ; Nr. 3395 : Science fiction classics"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637186579 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201184346> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5347"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637186676 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201190273> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5345"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637186729 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201195690> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5346"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71506592 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201216698> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5340"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201233312> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 1718"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/20123548X> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 2186"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71506851 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201241137> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5360"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71506876 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201244594> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5329"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71506979 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201249979> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5358"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71506980 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201250179> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5359"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71506982 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201250241> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5330"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71506991 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201251582> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5354"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71507319 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201281260> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5369"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71507418 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71508430 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201333872> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 7023"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201376792> <http://purl.org/dc/terms/bibliographicCitation> "Goldmann ; 4358 : Goldmann-Krimi"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201420910> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 2398"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637188439 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201442299> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5366"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637188445 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201442442> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5387"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637188447 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201442469> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5384"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637188467 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71509678 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201447800> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5368"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201462699> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 6735"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71510080 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201465922> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5385"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71510130 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201471108> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5367"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637188507 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201481022> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5392"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637188508 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201481065> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5393"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637188521 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201482150> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4553"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/20148613X> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Bu\u0308cher / 1 ; Nr. 5394"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637188890 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201491192> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5389"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637188971 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637189037 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201501066> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 3271"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201506173> <http://purl.org/dc/terms/bibliographicCitation> "Goldmann ; 3206 : Rote Krimi"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637189804 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201534606> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5400"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637189996 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201556278> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4316"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637190086 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201562197> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4513"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637190128 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201566141> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4042"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637190135 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201566664> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4162"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637190229 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201570165> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5353"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637190657 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201585359> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5414"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637190667 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201586894> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5370"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637190668 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201586924> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5356"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637190669 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201586932> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5357"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637191320 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201601540> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 3591"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71510538 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201667029> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5424"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71511919 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201720647> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5413"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201724898> <http://purl.org/dc/terms/isPartOf> "Heyne-Bildpaperback"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71512075 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201729903> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5391"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71512105 <http://purl.org/dc/terms/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201730995> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Bu\u0308cher ; Nr. 5421"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71512106 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201731029> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5423"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71512176 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71512362 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201757249> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5450"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/20182874X> <http://purl.org/dc/terms/bibliographicCitation> "Rororo ; 4277"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201828812> <http://purl.org/dc/terms/bibliographicCitation> "Rororo ; 4041"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71514078 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201837897> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4476"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201861437> <http://purl.org/dc/terms/bibliographicCitation> "Rororo ; 6214"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71514375 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201865130> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5448"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71514379 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201865149> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5430"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201867222> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 7133"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71515416 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201914271> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 685"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637193205 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201952610> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4390"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637193208 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201952629> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4509"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201966646> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 7102 : Sachbuch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201966654> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 4343"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637193410 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201975076> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5517"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637193512 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201985497> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4601"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637193567 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/201994658> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 122"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637193632 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202000958> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 2294"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202002063> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 4277"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637193744 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202009262> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5458"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/20201665X> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 4261"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637193960 <http://purl.org/dc/terms/title> "Heyne-Bu\u0308cher / 08"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202020843> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Bu\u0308cher / 08 ; Nr. 4451 : Heyne-Lexika"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202034569> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 7197"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/20203559X> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 7196"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637194342 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202042359> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4620"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202101630> <http://purl.org/dc/terms/isPartOf> "Heyne-Bildpaperback"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71516501 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202114716> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5383"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202131297> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 2069 : rororo-Thriller"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637195225 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202146863> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4316"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202152707> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 30"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202159051> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 4260"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637196116 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202207838> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5154"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202211827> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 4213"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637196139 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637196144 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202213757> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4644"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202241831> <http://purl.org/dc/terms/bibliographicCitation> "Goldmann ; 3750"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637196463 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/20225500X> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4634"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202263363> <http://purl.org/dc/terms/bibliographicCitation> "Rororo ; 4179 : Neue Frau"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202284573> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 6711"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202297101> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 2496"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202297438> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 2495"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202325350> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Bu\u0308cher / 6 ; Nr. 3108 : Science-fiction"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202343006> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 6426 : Ku\u0308chenbibliothek ; 6"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637196928 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202344266> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4643"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637197206 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202366685> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5154"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637197211 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202368327> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 7101"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637197296 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202380920> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 5440"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637197304 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202381390> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4606"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637197315 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202381986> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4509"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637197318 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202381994> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4390"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202408434> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 4431"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637197658 <http://purl.org/dc/terms/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202426920> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Bu\u0308cher ; Nr. 5443"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71517348 <http://purl.org/dc/terms/title> "Heyne-Bu\u0308cher / 07"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202490009> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Bu\u0308cher / 07 ; Nr. 4042"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71517351 <http://purl.org/dc/terms/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202490017> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Bu\u0308cher ; Nr. 4162 : Prakt. Reihe"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637198262 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202527093> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4290"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202616657> <http://purl.org/dc/terms/bibliographicCitation> "rororo ; 4536 : rororo-aktuell : Frauen aktuell"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202644642> <http://purl.org/dc/terms/bibliographicCitation> "Goldmann ; 3068 : Goldmann-Krimi : Rote Krimi"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637199472 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/20266340X> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 4513"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637199478 <http://purl.org/dc/terms/title> "Heyne-Bu\u0308cher"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/20266449X> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Bu\u0308cher ; Nr. 4162 : Prakt. Reihe"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k0rmm5k0x637199481 <http://purl.org/dc/terms/title> "Heyne-Bu\u0308cher / 07"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202664503> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Bu\u0308cher / 07 ; Nr. 4042"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202725995> <http://purl.org/dc/terms/bibliographicCitation> "Goldmann ; 7549 : Goldmann-Klassiker"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71518094 <http://purl.org/dc/terms/title> "Heyne-Bu\u0308cher / 08"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/20276432X> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Bu\u0308cher / 08 ; Nr. 4687"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202771466> <http://purl.org/dc/terms/bibliographicCitation> "Rororo ; 6735 : rororo-Sachbuch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202785882> <http://purl.org/dc/terms/bibliographicCitation> "Goldmann ; 7526 : Goldmann-Klassiker mit Erla\u0308uterungen"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71518338 <http://purl.org/dc/terms/title> "Heyne-Bu\u0308cher / 09"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202792080> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Bu\u0308cher / 09 ; 55"^^<http://www.w3.org/2001/XMLSchema#string> .
+_:node1k6a0v16bx71518470 <http://purl.org/dc/terms/title> "Heyne-Buch"^^<http://www.w3.org/2001/XMLSchema#string> .
+<https://d-nb.info/202811301> <http://purl.org/dc/terms/bibliographicCitation> "Heyne-Buch ; 2072"^^<http://www.w3.org/2001/XMLSchema#string> .

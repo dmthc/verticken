@@ -1,0 +1,12 @@
+   1015 <http://purl.org/dc/terms/bibliographicCitation>
+    820 <http://rdaregistry.info/Elements/u/P60333>
+    820 <http://purl.org/dc/elements/1.1/publisher>
+    803 <http://purl.org/dc/terms/title>
+    111 <http://rdaregistry.info/Elements/u/P60327>
+     99 <http://rdaregistry.info/Elements/u/P60470>
+     58 <http://purl.org/dc/elements/1.1/title>
+     35 <http://purl.org/dc/terms/isPartOf>
+     34 <http://purl.org/dc/terms/alternative>
+     29 <http://purl.org/dc/terms/description>
+     24 <https://d-nb.info/standards/elementset/gnd#preferredName>
+      6 <http://rdaregistry.info/Elements/u/P60493>
