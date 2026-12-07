@@ -21,6 +21,7 @@ SRC, DNB, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
 SHARDS, BASE, MAX_ROW_FILES = 256, 9780000000000, 200
 OK = lambda i: i.startswith(("978", "979")) and not i.startswith("9790")  # 979-0 = Noten (ISMN)
 TITLE, AUTHOR = int(os.environ.get("TITLE_LEN", 40)), int(os.environ.get("AUTHOR_LEN", 25))
+PUBL = int(os.environ.get("PUB_LEN", 18))
 os.makedirs(OUT + "/rows", exist_ok=True)
 os.makedirs(OUT + "/words", exist_ok=True)
 
@@ -88,19 +89,20 @@ firsts, index = [], {}
 for c in range(0, len(keys), chunk):
     part = keys[c:c + chunk]
     firsts.append(str(part[0]))
-    prev, deltas, ys, aus, tis = BASE, [], [], [], []
+    prev, deltas, ys, aus, tis, pbs = BASE, [], [], [], [], []
     for j, isbn in enumerate(part):
         t, a, y, pub = recs[isbn]
         deltas.append(b36(isbn - prev))
         ys.append(y)
         aus.append(cl(a, AUTHOR))
         tis.append(cl(t, TITLE))
+        pbs.append(cl(re.sub(r"\s*(?:verlag(?:sgesellschaft)?|verl\.|gmbh|mbh|& co\.?|kg|ag)\b\.?", " ", pub, flags=re.I).strip(" ,.;:"), PUBL))
         prev = isbn
         row = c + j
         for w in set(tokens(t)) | set(tokens(a)[:4]) | set([x for x in tokens(pub) if x not in PUB_STOP][:2]):
             index.setdefault(w, []).append(row)
     # spaltenweise: 1 Zeile ISBN-Abstände, dann je n Zeilen Jahr, Autor, Titel (komprimiert besser)
-    lines = [",".join(deltas)] + ys + aus + tis
+    lines = [",".join(deltas)] + ys + aus + tis + pbs  # Verlag am Ende (ältere Apps lesen nur bis Titel)
     put(f"{OUT}/rows/{c // chunk:03d}.txt", "\n".join(lines) + "\n")
 recs = None
 
@@ -115,7 +117,7 @@ for k in range(SHARDS):
     lines = sorted(shards.get(k, []))
     put(f"{OUT}/words/{k:03d}.txt", "\n".join(lines) + "\n")
 
-meta = {"v": 3, "base": BASE, "enc": "zlib-base64", "records": len(keys), "chunk": chunk, "shards": SHARDS, "firsts": firsts,
+meta = {"v": 3, "base": BASE, "pub": True, "enc": "zlib-base64", "records": len(keys), "chunk": chunk, "shards": SHARDS, "firsts": firsts,
         "source": "Open Library und der Deutschen Nationalbibliothek",
         "built": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")}
 json.dump(meta, open(OUT + "/meta.json", "w"))
