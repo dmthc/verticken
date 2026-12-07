@@ -1,0 +1,26 @@
+name: DNB-Reihenfelder finden
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/probe-dnb.yml"]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir out
+          # nur die ersten ~400 MB des Gesamtabzugs
+          curl -sL -r 0-400000000 https://data.dnb.de/opendata/dnb-all_lds.nt.gz -o head.gz || true
+          gunzip -c head.gz 2>/dev/null > head.nt || true
+          wc -l head.nt
+          cut -d' ' -f2 head.nt | sort | uniq -c | sort -rn > out/predicates.txt
+          grep -i -e 'Heyne-B' -e 'Goldmann' -e 'rororo' -e 'Fischer-Taschenb' -e 'Bastei-L' head.nt | cut -d' ' -f2 | sort | uniq -c | sort -rn > out/series_predicates.txt
+          grep -i -e 'Heyne-B' -e 'rororo ;' -e 'Goldmann ;' head.nt | head -300 > out/series_samples.txt
+          # vollständige Datensätze zu drei Beispielen
+          for s in $(grep -i 'Heyne-B' head.nt | cut -d' ' -f1 | sort -u | head -3); do grep -F "$s " head.nt; echo; done > out/records.txt
+          ls -l out
+          cd out && git init -q -b probe && git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm probe && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" probe
