@@ -30,10 +30,11 @@ jobs:
             | grep -F -e '/bibo/isbn13> ' -e '/bibo/isbn10> ' -e '/bibo/gtin14> ' -e '/1.1/title> ' \
                       -e '/u/P60327> ' -e '/1.1/publisher> ' -e '/terms/issued> ' \
                       -e '/terms/medium> ' -e '/u/P60048> ' \
+                      -e '/terms/bibliographicCitation> ' -e '/u/P60521> ' \
             | python3 tools/build_dnb.py - dnb.tsv 97
           ls -lh dnb.tsv
           echo "== Testbücher"
-          grep -i -e 'Wirklichkeit der Psyche' -e 'Medizin für jedermann' dnb.tsv | head -20
+          grep -i -e 'Friedhof der Kuscheltiere' dnb.tsv | head -20
 
       - name: Ergebnis in Branch dnb-data ablegen
         run: |

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Liest den DNB-Gesamtabzug (N-Triples, vorgefiltert per grep) und schreibt eine TSV mit
-isbn13 \t titel \t autor \t jahr \t verlag   (nur ISBNs mit dem Präfix PREFIX, Standard 9783).
+isbn13 \t titel \t autor \t jahr \t verlag \t reihennummern \t preis   (nur ISBNs mit dem Präfix PREFIX, Standard 9783).
 
 Aufruf: ... | python3 tools/build_dnb.py - AUSGABE.tsv [PREFIX]
 Datensätze stehen im Abzug zusammenhängend; ein Datensatz endet, wenn das Subjekt wechselt.
@@ -15,6 +15,8 @@ P = {
     "<http://rdaregistry.info/Elements/u/P60327>": "a", "<http://purl.org/dc/elements/1.1/publisher>": "p",
     "<http://purl.org/dc/terms/issued>": "y",
     "<http://purl.org/dc/terms/medium>": "m", "<http://rdaregistry.info/Elements/u/P60048>": "m",
+    "<http://purl.org/dc/terms/bibliographicCitation>": "c",  # Reihe ; Nummer, z. B. "Heyne-Buch ; 7627"
+    "<http://rdaregistry.info/Elements/u/P60521>": "r",        # Preis, z. B. "DM 9.80"
 }
 ONLINE = "RDACarrierType/1018"  # Online-Ressource (E-Book, PDF) – wird nicht angekauft
 skipped = 0
@@ -83,8 +85,16 @@ def flush():
     a = author_of(rec.get("a", [""])[0])
     y = next((m.group(0) for v in rec.get("y", []) for m in [re.search(r"1[5-9]\d\d|20\d\d", v)] if m), "")
     p = rec.get("p", [""])[0][:80]
+    # Reihennummern: "Heyne-Buch ; 7627" -> 7627 (mehrere mit Komma)
+    sn = sorted({m.group(1) for c in rec.get("c", []) for m in [re.search(r";\s*(?:Nr\.?\s*)?(\d{2,6})\b", c)] if m})
+    pr = ""
+    for v in rec.get("r", []):
+        m = re.search(r"(DM|EUR|€)\s*(\d+)[.,](\d\d)", v)
+        if m:
+            pr = ("D" if m.group(1) == "DM" else "E") + m.group(2) + m.group(3)
+            break
     for i in isbns:
-        out.write(f"{i}\t{t[:250]}\t{a}\t{y}\t{p}\n")
+        out.write(f"{i}\t{t[:250]}\t{a}\t{y}\t{p}\t{','.join(sn[:3])}\t{pr}\n")
         kept += 1
 
 
